@@ -1,1 +1,1 @@
-## Computational Physics Notes [Mark Newman + PHY617]
+## Computational Physics Notes [Mark Newman]
