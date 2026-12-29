@@ -1,5 +1,3 @@
-## Computational Physics Notes [Mark Newman]
-
 # Computational Physics Notes
 
 Structured study notes, derivations, and exercise implementations covering **Chapters 1–8 of Mark Newman's *Computational Physics*** alongside coursework notes for **PHY617 (Computational Physics)** at IIT Kanpur.
@@ -28,12 +26,6 @@ Structured study notes, derivations, and exercise implementations covering **Cha
 
 - **`phy617/lecture-notes/`** — Core derivations, stability notes, and topicwise summaries aligned with the course syllabus.
 - **`phy617/assignments/`** — Problem-set notebooks and scripts organized by assignment number.
-
-## File Naming Convention
-
-- **Chapters:** `ch01-introduction/`, `ch02-python-basics/`, ..., `ch08-odes/`
-- **Notebooks & scripts:** Lowercase with hyphens or underscores, e.g. `ex2-09_madelung_constant.py` or `ch05_quadrature_notes.ipynb`
-- **Colab tip:** Keep plots rendered in cell outputs before saving to GitHub so graphs preview directly in the browser.
 
 ## Tools & Libraries
 
